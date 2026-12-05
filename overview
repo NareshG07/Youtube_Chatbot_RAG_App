@@ -1,0 +1,10 @@
+RAG Application , 
+- Communicate with the App to get to know or get to solve our queries wrt a youtube video 
+
+- Document Loaders - transcript using YourTubeTranscriptApi
+- Text-splitters - Recursive character text splitters
+- Embedding-model - OpenAI Embedding model 
+- vector- store - FAISS
+- Retriver - Basic vector store retriver 
+- Prompt + context 
+- Generation - any gpt model 
